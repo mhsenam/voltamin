@@ -136,11 +136,15 @@ export const Testimonials = ({
             </p>
             <h2
               data-split
-              className="display mt-5 text-4xl font-extrabold text-navy-950 sm:text-5xl md:text-[3.5rem]"
+              className="display mt-5 text-balance text-3xl font-extrabold text-navy-950 sm:text-5xl md:text-[3.5rem]"
             >
-              Orange County
-              <br />
-              <span className="text-gold-600">trusts {business.name}.</span>
+              Orange County{" "}
+              {/* The break is desktop-only: on phones the natural wrap keeps
+                  "Voltamin Electric." together instead of orphaning it */}
+              <br className="hidden sm:block" />
+              <span className="text-gold-600">
+                trusts {business.name.split(" ").join("\u00A0")}.
+              </span>
             </h2>
             <div data-reveal data-delay="0.2" className="mt-7 flex items-center gap-5">
               <span className="text-7xl font-extrabold tabular-nums text-navy-950">

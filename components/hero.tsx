@@ -79,7 +79,8 @@ export const Hero = ({
           >
             {hero.headline}
             <br />
-            <span className="text-gold">{hero.headlineAccent}</span>
+            {/* A qualifier, not a second headline, so it sits a step smaller */}
+            <span className="text-[0.7em] text-gold">{hero.headlineAccent}</span>
           </h1>
 
           <p

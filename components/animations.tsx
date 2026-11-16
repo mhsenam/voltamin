@@ -54,7 +54,9 @@ export const Animations = () => {
       });
 
       all("[data-split]").forEach((el) => {
-        const split = SplitText.create(el, { type: "words" });
+        // reduceWhiteSpace off, or the nbsp that keeps "Voltamin Electric."
+        // on one line would be flattened to a breakable space before the split
+        const split = SplitText.create(el, { type: "words", reduceWhiteSpace: false });
         gsap.from(split.words, {
           opacity: 0,
           y: "0.5em",

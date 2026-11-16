@@ -35,7 +35,7 @@ export const siteConfig = {
 
   hero: {
     headline: "California Licensed Electrical Contractor",
-    headlineAccent: "(serving in Orange County)",
+    headlineAccent: "Serving Orange County",
   },
 
   proof: {
