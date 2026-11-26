@@ -6,20 +6,21 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   Menu,
   X,
-  Phone,
   ShieldCheck,
   MapPin,
   Facebook,
   Instagram,
 } from "lucide-react";
+import { CallCta } from "@/components/call-cta";
 import { siteConfig } from "@/config/site.config";
 import { cn } from "@/lib/utils";
 
+// Listed in page order
 const links = [
   { label: "Reviews", href: "#reviews" },
+  { label: "Work", href: "#work" },
   { label: "Services", href: "#services" },
   { label: "Process", href: "#process" },
-  { label: "Work", href: "#work" },
   { label: "Areas", href: "#areas" },
   { label: "FAQ", href: "#faq" },
 ];
@@ -136,16 +137,18 @@ export const Navigation = () => {
           </nav>
 
           <div className="flex items-center gap-2.5">
+            <CallCta size="nav" className="hidden sm:inline-flex" />
+            {/* The header's one gold button on phones; from sm up the call
+                button takes that place and this steps down to a plain link */}
             <a
-              href={`tel:${business.phoneRaw}`}
-              className="hidden items-center gap-2 rounded-[5px] border border-border px-3.5 py-2.5 text-[13px] font-semibold text-navy-950 transition-colors hover:border-navy-950 sm:inline-flex"
+              href="#contact"
+              className="inline-flex items-center whitespace-nowrap rounded-[5px] bg-gold px-3.5 py-2.5 text-[13px] font-bold text-navy-950 transition-colors hover:bg-gold-400 sm:hidden"
             >
-              <Phone className="h-3.5 w-3.5" />
-              {business.phone}
+              Contact Us
             </a>
             <a
               href="#contact"
-              className="inline-flex items-center whitespace-nowrap rounded-[5px] bg-gold px-3.5 py-2.5 text-[13px] font-bold text-navy-950 transition-colors hover:bg-gold-400 sm:px-4"
+              className="link-underline hidden whitespace-nowrap text-[13.5px] font-semibold text-navy-700 transition-colors hover:text-navy-950 sm:inline-block"
             >
               Contact Us
             </a>
@@ -188,13 +191,7 @@ export const Navigation = () => {
                   {link.label}
                 </a>
               ))}
-              <a
-                href={`tel:${business.phoneRaw}`}
-                className="mt-3 mb-3 inline-flex items-center justify-center gap-2 rounded-[5px] bg-navy-950 py-3 text-sm font-semibold text-white"
-              >
-                <Phone className="h-4 w-4" />
-                Call {business.phone}
-              </a>
+              <CallCta size="menu" className="my-3 w-full" />
             </div>
           </motion.nav>
         )}

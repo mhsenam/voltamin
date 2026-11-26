@@ -15,7 +15,7 @@ export const Services = () => (
   <section id="services" className="bg-white py-20 md:py-28">
     <div className="shell">
       <SectionHeading
-        index="01"
+        index="02"
         title="What we do"
         description={`${siteConfig.services.length} core services, every one of them carried out by a licensed C-10 contractor. If your job sits outside this list, call and ask — most electrical work in a home or small commercial space is something we can take on.`}
       />

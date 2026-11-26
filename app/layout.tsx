@@ -68,7 +68,7 @@ export const metadata: Metadata = {
 
 // LocalBusiness + WebSite + FAQPage structured data — all three describe
 // content that is visible on the homepage. Deliberately no aggregateRating:
-// the 5.0/106 figures are Thumbtack's, and self-serving review markup on
+// the rating figures are Thumbtack's, and self-serving review markup on
 // LocalBusiness entities is ineligible under Google's guidelines.
 const jsonLd = homeJsonLd();
 

@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import Image from "next/image";
-import { Phone, Star, Award, ShieldCheck } from "lucide-react";
+import { Star, Award, ShieldCheck } from "lucide-react";
+import { CallCta } from "@/components/call-cta";
 import { GoogleG } from "@/components/socials";
 import { siteConfig } from "@/config/site.config";
 import type { ReviewSource } from "@/lib/reviews";
@@ -97,14 +98,7 @@ export const Hero = ({
             data-delay="0.6"
             className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center"
           >
-            <a
-              href={`tel:${business.phoneRaw}`}
-              data-magnetic
-              className="inline-flex items-center justify-center gap-2 rounded-[5px] bg-gold px-6 py-3.5 text-[14.5px] font-bold text-navy-950 transition-colors hover:bg-gold-400"
-            >
-              <Phone className="h-4 w-4" />
-              Call {business.phone}
-            </a>
+            <CallCta size="hero" data-magnetic className="w-full sm:w-auto" />
           </div>
 
           {/* Rating strip */}

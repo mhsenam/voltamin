@@ -153,7 +153,7 @@ collapsed.
 ### Photos
 
 `components/work.tsx` reads `/public/images/google-01.webp` … `google-40.webp` — 40 files,
-the top photos on the Google Business Profile (replaced from there on 2026-11-05), shown
+the top photos on the Google Business Profile (replaced from there on 2026-11-26), shown
 12 at a time behind a "View all" toggle, with a keyboard-navigable lightbox. A "More
 photos on Google" button links to the profile's photo gallery (`social.googlePhotos`). To
 change the set, drop files in `public/images` and update the `photos` array. The hero
@@ -167,17 +167,17 @@ image is set separately in `components/hero.tsx`.
 
 | # | Component | Notes |
 | --- | --- | --- |
-| | `navigation` | Sticky header with logo, section links, phone, mobile menu |
-| | `hero` | Headline, call/quote buttons, rating strip, feature photo |
+| | `navigation` | Sticky header with logo, section links, call button, mobile menu |
+| | `hero` | Headline, call button, rating strip, feature photo |
 | | `testimonials` | Bold rating header, Thumbtack/Google tabs, auto-scrolling review rows |
+| 01 | `work` | 40-photo gallery with lightbox |
 | | `socials` | Google, Facebook, Instagram and WhatsApp link cards |
 | | `marquee` | Scrolling service keywords |
 | | `trust-bar` | Five credibility badges |
-| 01 | `services` | Ten services with detail chips + project qualifiers, each linking to its landing page |
+| 02 | `services` | Ten services with detail chips + project qualifiers, each linking to its landing page |
 | | `free-service-call` | The free-estimate differentiator |
-| 02 | `process` | Five steps from call to walk-through |
-| 03 | `clients` | Residential / commercial / industrial + payment chips |
-| 04 | `work` | 40-photo gallery with lightbox |
+| 03 | `process` | Five steps from call to walk-through |
+| 04 | `clients` | Residential / commercial / industrial + payment chips |
 | 05 | `about` | Owner story, licence verification, zoomable certificate gallery (`certificates`) |
 | 06 | `service-area` | 26 Orange County cities |
 | | `faq` | Eight-question accordion |
@@ -254,7 +254,7 @@ voltamin/
   canonical, OG URL and structured-data reference derives from it.
 - `app/layout.tsx` emits a JSON-LD `@graph` with `Electrician` (licence, phone,
   city-level address, `areaServed`), `WebSite`, and `FAQPage` (the visible FAQ list).
-  Deliberately **no `aggregateRating`**: the 5.0/106 figures are Thumbtack's, and
+  Deliberately **no `aggregateRating`**: the rating figures are Thumbtack's, and
   self-serving review markup on LocalBusiness entities is ineligible under Google's
   guidelines. Ratings live in visible text, attributed to their platform.
 - `app/sitemap.ts` lists the homepage, `/services`, and the ten service pages;

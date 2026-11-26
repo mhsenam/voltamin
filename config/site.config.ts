@@ -41,7 +41,7 @@ export const siteConfig = {
   proof: {
     rating: 5.0,
     ratingLabel: "Exceptional",
-    reviewCount: 106,
+    reviewCount: 113,
     photoCount: 334,
     topProYears: "2025 & 2026",
     backgroundCheckYears: "2025 & 2026",
@@ -66,7 +66,7 @@ export const siteConfig = {
     { label: "C-10 Licensed, Bonded & Insured", detail: "CSLB Lic. #1159185" },
     { label: "Background Checked", detail: "Verified 2025 & 2026" },
     { label: "Thumbtack Top Pro", detail: "2025 & 2026" },
-    { label: "5.0 Rating (Exceptional)", detail: "106 verified Thumbtack reviews" },
+    { label: "5.0 Rating (Exceptional)", detail: "113 verified Thumbtack reviews" },
     { label: "Free Service Call", detail: "No obligation" },
   ],
 
@@ -291,12 +291,75 @@ export const siteConfig = {
   },
 
   // Archive of the written Thumbtack reviews, verbatim as of 2026-10-08,
-  // refreshed on 2026-11-05 (scraped with Playwright, newest first). The
+  // refreshed on 2026-11-05 and 2026-11-26 (newest first). The
   // site shows live reviews and
   // only falls back to these when the live fetch is unavailable (no API key,
-  // or the scrape failed). Dates under three weeks old were shown relative
+  // or the scrape failed). Dates under a month old were shown relative
   // on Thumbtack and are approximate.
   reviews: [
+    {
+      name: "Candy S.",
+      date: "Nov 23, 2026",
+      rating: 5,
+      service: "",
+      details: "",
+      body: "We were fortunate to have found Sam from Voltamin Electric. He arrived at our house as promised, making phone calls alerting us to his progress. He installed a security light with precision, leaving the workspace cleared. His speed, knowledge and skills were certainly in evidence. Equally impressive was how honest and genuine he is. A rare find!",
+      reply: "",
+    },
+    {
+      name: "John D.",
+      date: "Nov 22, 2026",
+      rating: 5,
+      service: "",
+      details: "",
+      body: "Sam did a great job with the ceiling fan installation. Highly recommend!",
+      reply: "",
+    },
+    {
+      name: "Patty C.",
+      date: "Nov 21, 2026",
+      rating: 5,
+      service: "Circuit Breaker Panel or Fuse Box Repair",
+      details: "",
+      body: "Sam was absolutely amazing! He responded immediately and resolved our issue within an hour of our request. Not only was he incredibly helpful and efficient, but he was also a true gentleman and consummate professional. Exceptional customer service! Thank you, Sam!",
+      reply: "",
+    },
+    {
+      name: "Arman G.",
+      date: "Nov 12, 2026",
+      rating: 5,
+      service: "Switch and Outlet Installation",
+      details: "Yes, there is existing wiring • Install switch or outlet • 2 switches or outlets • Rooms without water access, like a bedroom • Drywall • Commercial • Renter, with owner's permission to do this job",
+      body: "I couldn’t have asked for a professional and personable electrician. Sam is someone who helped me achieve exactly what I needed for me new office. Finding someone who really cares about the quality of their work is not easy to come by these days. I am referring him to anyone I personally know and publicity sharing my experience here as well. Thank you Sam!",
+      reply: "",
+    },
+    {
+      name: "Elsie N.",
+      date: "Nov 5, 2026",
+      rating: 5,
+      service: "Lighting Installation",
+      details: "New lighting installation • 2-4 lights • 10 - 14 feet (high ceiling) • Indoors • Existing property • Condo or apartment",
+      body: "I had a wonderful experience working with Sam. He was prompt, professional, and incredibly responsive throughout the entire process. Communication was quick and seamless, and he worked steadily and efficiently to install both of my ceiling chandeliers. He finished both in about 2 hours. I liked that he took his time and made sure everything was perfect. I was very impressed with the quality of his work and how smoothly everything went. I highly recommend him and would absolutely hire him again for future projects!",
+      reply: "",
+    },
+    {
+      name: "Jillisa O.",
+      date: "Nov 5, 2026",
+      rating: 5,
+      service: "Lighting Installation",
+      details: "",
+      body: "⭐⭐⭐⭐⭐ Excellent experience from start to finish! We needed an electrician to relocate a hanging light fixture in our kitchen. He responded quickly, provided a quote, and was able to complete the project the very next day. He even patched the drywall where the original electrical box had been located, rather than leaving us with a hole to repair ourselves. Everything looks great! Professional, responsive, efficient, and high-quality work. We will definitely be using him again and highly recommend him!",
+      reply: "",
+    },
+    {
+      name: "Daniel B.",
+      date: "Nov 5, 2026",
+      rating: 5,
+      service: "Switch and Outlet Installation",
+      details: "Yes, there is existing wiring • Install switch or outlet • 6 or more switches or outlets • Rooms with water access, like the kitchen • Drywall • Condo or apartment • Owner",
+      body: "Sam installed 7 GFCI outlets in my rental unit and did a fantastic job. He was on time, honest and upfront about pricing, and very sincere in the way he communicates. One outlet turned out to be a really difficult rewire — he handled it without complaining and never asked for more money. I highly recommend Voltamin Electric and will call Sam first for any future electrical work.",
+      reply: "Thank you so much, Daniel, for your kind words and thoughtful review! I really appreciate your trust and the opportunity to work on your property. I'm glad you're happy with the results. It was a pleasure working with you, and I'd be happy to help with any future electrical projects. Sam Amini Electrical Contractor Voltamin Electric C-10 Lic. #1159185 818-699-2255 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+    },
     {
       name: "Jafar A.",
       date: "Nov 1, 2026",
@@ -1254,14 +1317,91 @@ export const siteConfig = {
   ],
 
   // Archive of the Google reviews as of 2026-10-14, refreshed on 2026-11-05
-  // (41 written reviews; five more rate 5 stars without any text, and Rita
-  // Hecker-Boyce's Oct 6, 2026 review is no longer on the listing). Same
-  // fallback role as `reviews`. Google only shows relative dates, so these
-  // are approximate.
+  // and 2026-11-26 (47 written reviews; five more rate 5 stars without any
+  // text, and Rita Hecker-Boyce's Oct 6, 2026 review is no longer on the
+  // listing). Same fallback role as `reviews`. Google only shows relative
+  // dates, so these are approximate.
   googleReviews: {
     rating: 5,
-    count: 41,
+    count: 52,
     reviews: [
+      {
+        name: "Elham Sadeghzadeh",
+        date: "Nov 25, 2026",
+        rating: 5,
+        body: "I highly recommend Sam! He replaced the outlet for my EV charger, which wasn’t working properly, and also fixed and adjusted my backyard lights. He is professional, knowledgeable, and pays great attention to detail. Everything has been working perfectly since his visit. I’m very happy with his work and would definitely use his services again. Thank you, Sam, for your excellent service!",
+        reply: "Thank you so much, Elham Khanoom! I really appreciate your kind words. I'm happy I could help with your electrical project. I am proud working with you, and I'm always happy to help whenever you need me. Sam Amini Electrical Contractor Voltamin Electric (818) 699-2255 C-10 Lic. #1159185 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "Candy Sperling",
+        date: "Nov 24, 2026",
+        rating: 5,
+        body: "We were fortunate to have found Sam from Voltamin Electric. He arrived at our house as promised, making phone calls alerting us to his progress. He installed a security light with precision, leaving the workspace cleared. His speed, knowledge and skills were certainly in evidence. Equally impressive was how honest and genuine he is. A rare find!",
+        reply: "Dear Candy Thanks a million for the support, kind words and the time you took to write such a thoughtful review and share a photo. I'm so proud working with you, and I'm happy to hear you're satisfied with my work. Your support and words mean a lot to me and my business (Voltamin Electric) Sam Amini Electrical Contractor Voltamin Electric (818) 699-2255 C-10 Lic. #1159185 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "ARMAN S.G.",
+        date: "Nov 23, 2026",
+        rating: 5,
+        body: "Great work! Thanks Sam!",
+        reply: "Thank you, Arman Jan, I really appreciate your trust, support, and your review! Sam Amini Electrical Contractor Voltamin Electric C-10 Lic. #1159185 (818) 699-2255 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "John Darland",
+        date: "Nov 23, 2026",
+        rating: 5,
+        body: "Sam did a great job with the ceiling fan installation. Highly recommend!",
+        reply: "Thank you, John, I really appreciate you for the time to leave me a perfect review and share the pictures. It was great meeting you and I'm also happy I could help with your ceiling fan light. Sam Amini Voltamin Electric (818) 699-2255 www.VoltaminElectric.com Sam@VoltaminElectric.com",
+      },
+      {
+        name: "William Irving",
+        date: "Nov 23, 2026",
+        rating: 5,
+        body: "I had a fantastic experience with Voltamin Electric! I reached out through Thumbtack to get my old 150W 12-volt low-voltage lighting transformer replaced with a new Hampton Bay smart 200-watt landscape lighting transformer. Sam responded within minutes and immediately offered to come out for a free estimate. What really impressed me was his patience and customer service—he even kindly waited for me to run to Home Depot to pick up the new transformer so he could get the job done right away.",
+        reply: "Dear William, Thank you so much! I really appreciate your support and warm words and your trust in me. It was a pleasure meeting you and helping with your landscape lighting and transformer. I'm glad everything worked out well. Thanks again for your support! Sam Amini Voltamin Electric 8186992255",
+      },
+      {
+        name: "Patty Covarrubias",
+        date: "Nov 22, 2026",
+        rating: 5,
+        body: "Sam was absolutely amazing! He responded immediately and resolved our issue within an hour of our request. Not only was he incredibly helpful and efficient, but he was also a true gentleman and consummate professional. Exceptional customer service! Thank you, Sam!",
+        reply: "Thanks a million, Patty! I really appreciate your warm words and support. I'm happy I could help and get everything done quickly. It was a pleasure working with you. Thanks again for trusting Voltamin Electric. Sam Amini Electrical Contractor Voltamin Electric (818) 699-2255 C-10 Lic. #1159185 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "Elsie N",
+        date: "Nov 12, 2026",
+        rating: 5,
+        body: "I had a wonderful experience working with Sam. He was prompt, professional, and incredibly responsive throughout the entire process. Communication was quick and seamless, and he worked steadily and efficiently to install both of my ceiling chandeliers. He finished both in about 2 hours. I liked that he took his time and made sure everything was perfect. I was very impressed with the quality of his work and how smoothly everything went. I highly recommend him and would absolutely hire him again for future projects!",
+        reply: "Thank you so much, Elsie! I really appreciate your kind words and taking the time to share these beautiful photos. It was a pleasure working with you, and I'm so happy you loved how everything turned out. Thank you again for trusting me with your lighting project. I look forward to helping you with any future electrical work! Sam Amini Electrical Contractor Voltamin Electric Phone: (818) 699-2255 C-10 Lic. #1159185 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "Michelle Shipley",
+        date: "Nov 12, 2026",
+        rating: 5,
+        body: "Sam has done multiple electrical work projects for me over the 2 years and I cannot say enough nice things about him. He is so meticulous, his top priority is safety, he gives fair pricing, and most importantly, he is the kindest man I’ve ever hired to do work on my house. It’s to the point where if my husband and I need something done that involves electricity we get excited because get to hire Sam. I first hired him to install my chandelier. The day I called him out to give me a quote he was the only one that went into my attic before I even hired him to give me an accurate assessment of what the job would require. The other 2 electricians said they couldn’t tell me how much it would cost until they got up there and wouldn’t go up there until I hired them. Another time the electrical wire from my breaker to my AC condenser was cut by another contractor. The HVAC contractor wanted to replace the entire wire for 2500, another electrician wanted to do the same. But Sam again went into my attic and was able to cut the wire in the middle and identify which end the damage was coming from and then install a junction box to cut down on the expensive of replacing the entire wire saving me 1700 dollars. This was the correct way to deal with this situation and a much more labor intensive way to fix the wire which took him almost all day. This man does not cut corners. I have utmost trust in Sam’s integrity and work.",
+        reply: "Michelle, thank you so much for taking the time to write such a wonderful and detailed review! I really appreciate your kind words and the photos you shared. It truly means a lot to me that you've trusted me with your electrical work over the past two years. I'm very grateful for your continued trust and support, and I'm so happy to know that you've been satisfied with my work. I always try my best to do quality work, make sure everything is done safely, and treat every customer's home with care and respect. Hearing that you appreciate my work really means a lot to me. Thank you again, Michelle, for being such a wonderful customer and for supporting my small business. Your review and recommendation mean more than you know, and I truly appreciate everything. It's always a pleasure working with you and your family. Please don't hesitate to reach out anytime you need anything. I'll always be happy to help! Sam Amini Electrical Contractor Voltamin Electric C-10 Lic. #1159185 818-699-2255 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "Jillisa O'Brien",
+        date: "Nov 12, 2026",
+        rating: 5,
+        body: "Excellent experience from start to finish! We needed an electrician to relocate a hanging light fixture in our kitchen. He responded quickly, provided a quote, and was able to complete the project the very next day. He even patched the drywall where the original electrical box had been located, rather than leaving us with a hole to repair ourselves. Everything looks great! Professional, responsive, efficient, and high-quality work. We will definitely be using him again and highly recommend him!",
+        reply: "Hi Jillisa, Thank you so much for your wonderful review! I really appreciate you taking the time to write such nice words about my work. Thank you for trusting me and giving me the opportunity to help you with your kitchen lighting. I'm very happy that you liked the work and how everything turned out. I always try my best to do a good job, make sure everything is safe, and leave everything clean when I'm finished. Your kind words and your support really mean a lot to me, especially because I'm working hard to grow my small business. Reviews like yours help me a lot, and I really appreciate it. Thank you again, Jillisa, for being such a kind and wonderful customer. It was a pleasure meeting you and working in your home. If you ever need anything in the future, please feel free to call or text me anytime. I'll always be happy to help you! Thank you again for everything, and God bless you and your family! Sam Amini Electrical Contractor Voltamin Electric C-10 Lic. #1159185 818-699-2255 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "Wendie",
+        date: "Nov 12, 2026",
+        rating: 5,
+        body: "This is my second time using Sam, and once again, I’m very happy with his service. We were having electrical issues with the power going out on one side of our home. I called Sam, and he came out later that same day. His pricing is fair, he is responsive, and you can tell he genuinely cares about making his customers happy. He is honest, dependable, and truly cares about doing a good job. I highly recommend Sam!",
+        reply: "Thanks, Wendie! I really appreciate you having me back and taking the time to leave a review. I’m glad I could help with the power issue, and it was great seeing you again. Sam Amini Electrical Contractor Voltamin Electric 818-699-2255 C-10 Lic. #1159185 Sam@VoltaminElectric.com www.VoltaminElectric.com",
+      },
+      {
+        name: "Daniel Bui",
+        date: "Nov 12, 2026",
+        rating: 5,
+        body: "Sam installed 7 GFCI outlets in my rental unit and did a fantastic job. He was on time, honest and upfront about pricing, and very sincere in the way he communicates. One outlet turned out to be a really difficult rewire — he handled it without complaining and never asked for more money. I highly recommend Voltamin Electric and will call Sam first for any future electrical work.",
+        reply: "Thank you, Daniel! I really appreciate your kind words and your trust. That one outlet took a little extra work, but I’m glad we got it fixed. It was nice working with you, and I’ll be happy to help again anytime. Sam Amini Voltamin Electric",
+      },
       {
         name: "Jafar Assaf",
         date: "Nov 2, 2026",
@@ -1572,7 +1712,7 @@ export const siteConfig = {
     title:
       "Voltamin Electric | Licensed C-10 Electrician in Orange County, CA",
     description:
-      "California licensed, bonded and insured C-10 electrical contractor serving Orange County. Panel upgrades, EV chargers, lighting, outlets, wiring, and fans. 5.0 rating from 106 reviews. Free service call.",
+      "California licensed, bonded and insured C-10 electrical contractor serving Orange County. Panel upgrades, EV chargers, lighting, outlets, wiring, and fans. 5.0 rating from 113 reviews. Free service call.",
     keywords: [
       "electrician Orange County",
       "C-10 electrical contractor",

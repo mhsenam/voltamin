@@ -8,7 +8,7 @@ export const Clients = () => (
   <section className="bg-white py-20 md:py-28">
     <div className="shell">
       <SectionHeading
-        index="03"
+        index="04"
         title="Who we work with"
         description="Homeowners, business owners, and property managers across Orange County. That range keeps us sharp on both finish quality and code, and it means most jobs are something we have handled before."
       />

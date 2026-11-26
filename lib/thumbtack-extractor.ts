@@ -14,8 +14,10 @@
  * the stars row's aria-label ("5 stars out of 5 star rating"); the older svg
  * width trick below is kept as a fallback. A review card's innerText lines are
  * name, date, bullet, "Hired on Thumbtack", body, details, "<pro>'s reply", reply;
- * the service label is read from the card's last element instead. React tracks
- * the select value, so the sort is set through the native value setter.
+ * the service label is read from the card's last element instead. On a card
+ * with neither details nor a reply that label is also the last line of the
+ * card, so it is dropped from the body.
+ * React tracks the select value, so the sort is set through the native value setter.
  */
 export const THUMBTACK_EXTRACTOR = String.raw`(() => {
   const T = (window.__tt = { done: false, reviews: [], aggregate: null, error: null });
@@ -65,7 +67,7 @@ export const THUMBTACK_EXTRACTOR = String.raw`(() => {
       rating: rating(c),
       service,
       details: det >= 0 ? lines[det].replace(/^Details:\s*/i, '') : '',
-      body: lines.slice(start, end).filter((l) => !isMore(l)).join(' '),
+      body: lines.slice(start, end).filter((l) => !isMore(l) && l !== service).join(' '),
       reply: replyLines.filter((l) => !isMore(l)).join(' '),
     };
   };

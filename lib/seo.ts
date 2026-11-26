@@ -3,7 +3,7 @@
  * lib/seo.check.ts can assert on the exact JSON that ships to the page.
  *
  * Policy notes (Google structured-data guidelines):
- *  - No aggregateRating anywhere: the 5.0/106 figures are Thumbtack's, and
+ *  - No aggregateRating anywhere: the rating figures are Thumbtack's, and
  *    reviews a business marks up about itself are "self-serving" for
  *    LocalBusiness/Organization and ineligible for rich results. Combining
  *    platform ratings is not allowed either, so the rating lives in visible

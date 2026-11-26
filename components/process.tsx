@@ -5,7 +5,7 @@ export const Process = () => (
   <section id="process" className="bg-navy-50 py-20 md:py-28">
     <div className="shell">
       <SectionHeading
-        index="02"
+        index="03"
         title="How it works"
         description="Five steps from first call to final walk-through. You know the scope and the price before anything is opened up, and nothing changes without a conversation first."
       />

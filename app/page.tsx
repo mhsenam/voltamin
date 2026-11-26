@@ -57,6 +57,7 @@ export default async function Home() {
       <main>
         <Hero thumbtack={thumbtack} google={google} />
         <Testimonials thumbtack={thumbtack} google={google} />
+        <Work />
         <Socials />
         <Marquee />
         <TrustBar />
@@ -64,7 +65,6 @@ export default async function Home() {
         <FreeServiceCall />
         <Process />
         <Clients />
-        <Work />
         <About />
         <ServiceArea />
         <FAQ />

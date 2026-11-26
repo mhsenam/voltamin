@@ -51,7 +51,7 @@ const channels = [
   },
 ];
 
-/** Big, branded links to every channel, right after the reviews. */
+/** Big, branded links to every channel, right after the gallery. */
 export const Socials = () => (
   <section className="relative overflow-hidden bg-navy-950 py-16 text-white md:py-20">
     <div

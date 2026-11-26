@@ -55,10 +55,10 @@ export const Work = () => {
   }, [active]);
 
   return (
-    <section id="work" className="bg-navy-50 py-20 md:py-28">
+    <section id="work" className="bg-white py-20 md:py-28">
       <div className="shell">
         <SectionHeading
-          index="04"
+          index="01"
           title="Recent work"
           description={`Lighting, outlets, panels, and fans across ${siteConfig.business.region} homes and businesses. Over ${siteConfig.proof.photoCount} job photos documented — a selection is below.`}
         />
